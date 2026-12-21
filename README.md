@@ -1,4 +1,6 @@
 # ZhouYiLab - 周易实验室
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 ## 商务合作微信-备注周易实验室: 17306666568
 ## 基于当前算法java版本实现的项目
 https://www.mingtugps.cn/
